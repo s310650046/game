@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Johnny & Coco — 小遊戲</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="ui">
+  <div id="topbar">
+    <div id="hearts"></div>
+    <div id="title">Johnny &amp; Coco</div>
+  </div>
+  <div id="dialog" class="hidden">
+    <div class="inner pixel-border">
+      <div id="dialog-text" class="body"></div>
+      <button id="dialog-ok" class="pixel-btn">OK</button>
+    </div>
+  </div>
+  <div id="question-modal" class="hidden">
+    <div class="inner pixel-border">
+      <div id="q-title" class="title"></div>
+      <div id="q-options" class="pixel-options"></div>
+    </div>
+  </div>
+</div>
+<canvas id="game" width="1024" height="480"></canvas>
+<script src="main.js"></script>
+</body>
+</html>
